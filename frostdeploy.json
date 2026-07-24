@@ -1,0 +1,4 @@
+{
+  "kind": "static",
+  "build": { "command": null, "output": ".", "install": "none" }
+}
