@@ -1,0 +1,6 @@
+{
+  "runtime": "python",
+  "role": "worker",
+  "build": { "install": "pip" },
+  "run": { "command": "python main.py" }
+}
